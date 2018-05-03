@@ -1,1 +1,1 @@
-Welcome to the lc_toolbox wiki!
+Want more information? Need documentation? Checkout the LCToolbox website: [https://meco.pages.mech.kuleuven.be/lc_toolbox](https://meco.pages.mech.kuleuven.be/lc_toolbox).
